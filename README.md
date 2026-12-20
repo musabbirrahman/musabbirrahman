@@ -36,13 +36,9 @@
 ### 🔹 Sunset (private repo)
 📌 An on-device, offline AI voice assistant — Qwen + Whisper + Pocket TTS, built for daily use on my own phone.
 
-### 🔹 Pocket Fishing
-📌 A cozy, relaxing browser fishing game. No install, no dependencies — just open and play.
-🔗 https://musabbirrahman.github.io/pocket-fishing/
-
-### 🔹 Dodge the Blocks
-📌 A browser game: dodge falling hazards across 11 biomes, each with its own weather and mechanics.
-🔗 https://musabbirrahman.github.io/dodge-the-blocks/
+### 🔹 Little Pause Arcade
+📌 My browser game hub — a shelf of small, calm games (Pocket Fishing, Pocket Astronomy, The Last Postman, Cloud Catch and more). No download, no account, just open and play.
+🔗 https://musabbirrahman.github.io/little-pause-arcade/
 
 ### 🔹 My Portfolio
 📌 My portfolio — GolpoNeer, a landing demo, and a bug-fix before/after demo.
@@ -86,6 +82,7 @@ TypeScript · HTML · CSS · JavaScript · React · Next.js · Tailwind CSS · V
 
 - 💼 LinkedIn: https://www.linkedin.com/in/musabbirrahman/
 - 🌐 Portfolio: https://musabbirrahman.dev
+- 📄 Biography & writing: https://musabbirrahman.me
 - 📖 GolpoNeer: https://golponeer.com
 - 🍰 Sweet Cravings: https://sweetcravingsrajshahi.com
 
