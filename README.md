@@ -1,13 +1,13 @@
 ## 👋 Hi, I'm Musabbir Rahman
 
-💻 Founder of GolpoNeer (golponeer.com) — a calm home for Bangla & English stories | 🍰 Built Sweet Cravings — a full ordering site for a real dessert shop | ⚛️ Aspiring Web Developer | 🚀 Learning Backend
+💻 Web Developer & Independent Builder, based in Jamalpur, Bangladesh | 📖 Founder of GolpoNeer (golponeer.com) — a calm, free home for Bangla & English stories | 🍰 Built Sweet Cravings — a full ordering site for a real dessert shop
 
 ---
 
 ## 🚀 About Me
 
 - 🎯 Founder of **GolpoNeer** — a free, bilingual story platform, built with React, Vite & Supabase
-- 📖 38 stories live — source-checked public-domain classics and new writers, published chapter by chapter
+- 📖 45+ stories live — source-checked public-domain classics and new writers, published chapter by chapter
 - 🆓 Read free, write free — no locked chapters, no app to install
 - 🍰 Built **Sweet Cravings** — full ordering website (menu, cart, checkout, tracking, bKash/Nagad) with Next.js + Cloudflare Workers + Turso
 - 🎙️ Building **Sunset** — an on-device, offline AI voice assistant (Qwen + Whisper, private repo)
@@ -46,7 +46,7 @@
 
 ### 🔹 My Portfolio
 📌 My portfolio — GolpoNeer, a landing demo, and a bug-fix before/after demo.
-🔗 https://musabbirrahman.vercel.app
+🔗 https://musabbirrahman.dev
 
 ---
 
@@ -85,7 +85,7 @@ TypeScript · HTML · CSS · JavaScript · React · Next.js · Tailwind CSS · V
 ## 🤝 Connect With Me
 
 - 💼 LinkedIn: https://www.linkedin.com/in/musabbirrahman/
-- 🌐 Portfolio: https://musabbirrahman.vercel.app
+- 🌐 Portfolio: https://musabbirrahman.dev
 - 📖 GolpoNeer: https://golponeer.com
 - 🍰 Sweet Cravings: https://sweetcravingsrajshahi.com
 
